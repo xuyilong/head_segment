@@ -1,0 +1,15 @@
+# 数据集
+data/
+dataset/
+datasets/
+
+# 训练输出
+runs/
+logs/
+checkpoints/
+outputs/
+
+# 模型权重文件
+*.pth
+*.pt
+*.ckpt
